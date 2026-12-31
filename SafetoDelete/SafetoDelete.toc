@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: SafetoDelete
+## Notes: Colored overlay and tooltip rationale showing how safe it is to delete quest items in your bags.
+## Version: 0.1
+## SavedVariables: SafetoDeleteDB
+
+Overrides.lua
+SafetoDelete.lua
